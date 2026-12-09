@@ -88,6 +88,10 @@ const FEATURES: [string, string[]][] = [
 ];
 
 const CHANGES: [string, string, string[]][] = [
+  ['0.4.1', '9 December 2026', [
+    'botlings tells you when an update is ready. Restart right away or let it install when you quit.',
+    'After an update, a short card shows what is new.',
+  ]],
   ['0.4.0', '9 December 2026', [
     'Bots on ChatGPT too: pick a Claude or an OpenAI model for each bot, and switch with a handoff note.',
     'Meety’s inbox: once an hour it looks at Slack, mail and meeting notes and brings what needs you, one card at a time.',
