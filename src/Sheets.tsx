@@ -30,7 +30,8 @@ const FAQ: [string, string][] = [
 /** Everything the released app does, by topic. */
 const FEATURES: [string, string[]][] = [
   ['Bots', [
-    'Each bot is a Claude Code session in a folder of yours. It works at its folder and shows the file it’s on.',
+    'Each bot works in a folder of yours, on a Claude model or an OpenAI model (with the ChatGPT app). It works at its folder and shows the file it’s on.',
+    'Switch a bot between Claude and ChatGPT any time. It writes a handoff note for the new model first.',
     'A bot comes to the centre when it needs you, with a permission, a question or its answer.',
     'Bots that wait on someone else take a nap off to the side and wake up with anything new.',
     'Subagents show up as small copies of their bot.',
@@ -42,7 +43,10 @@ const FEATURES: [string, string[]][] = [
     'Claude sessions from VS Code and terminals can show on the canvas too.',
     'Bots that are done can hop onto your screen beside the pill, over every app.',
     'Bots can ask each other. The one asking walks over, and you see the exchange in both chats.',
-    'A bot on the web stands at a browser beside its folder.',
+    'A bot on the web stands at a browser beside its folder, and one using Slack, Outlook or another connection stands at that logo.',
+    'Bots read your todo list in Reminders and tick a todo off once it’s really done.',
+    'Long answers read like a good document: plans come as steps with a title, a duration and a result.',
+    'Markdown files open in botlings’ own window, and you edit right in the text.',
     'botlings updates itself when you quit.',
   ]],
   ['Rex', [
@@ -58,27 +62,42 @@ const FEATURES: [string, string[]][] = [
     'The record button lights up when a call starts.',
     'Before a meeting you accepted, Meety reads Slack and mail about it and brings you what to clarify.',
     'A daily brief in the morning with what needs your answer. Meety only reads, never sends.',
+    'Inbox: once an hour Meety looks at new Slack messages, mails and meeting notes. What needs you comes one card at a time, with a suggestion: hand it to a bot, a meeting slot, a drafted answer or a reminder.',
+    'Weekly sweep: on Fridays Meety goes through your todos and your bots’ week with you and ticks off what’s really done.',
+    'One ledger of your decisions from meetings, Slack and mail, which your bots can look things up in.',
   ]],
   ['Dictation', [
-    'Hold fn to talk to a bot, or press it twice to talk hands-free.',
-    'Press fn three times to dictate into any app.',
+    'Tap fn to bring botlings forward. Hold it a second to talk to a bot, or press it twice to talk hands-free.',
+    'Press fn three times to dictate into any app. Pick another key if fn is taken.',
     'Teach it your words and how they’re spelled.',
     'Speech becomes text on your Mac, with local speech models (about 600 MB, downloaded once).',
   ]],
   ['Your setup', [
     'Your style: rules every Claude session reads, and suggestions from the corrections you make.',
     'Skills: every skill on your Mac, global or per project.',
-    'Connections: Slack, Notion, Jira and more, with who is logged in, and more to add. Always allow one in a folder.',
+    'Connections: Slack, Notion, Jira and more, with who is logged in, and more to add. Switch one off for your bots, always allow one in a folder, and connect ChatGPT apps.',
+    'Permissions in one checklist that ticks the moment you allow something, without a restart.',
     'Hand open reminders to a bot.',
   ]],
   ['Safety', [
     'Your API keys stay sealed in the keychain. Bots use them without ever seeing them.',
     'A guard stops commits and pushes that would publish a secret.',
-    'botlings stays out of screen sharing and screenshots unless you turn that off.',
+    'botlings can stay out of screen sharing and screenshots, with one switch in Settings.',
+    'botlings never jumps in front by itself.',
   ]],
 ];
 
 const CHANGES: [string, string, string[]][] = [
+  ['0.4.0', '9 December 2026', [
+    'Bots on ChatGPT too: pick a Claude or an OpenAI model for each bot, and switch with a handoff note.',
+    'Meety’s inbox: once an hour it looks at Slack, mail and meeting notes and brings what needs you, one card at a time.',
+    'Weekly sweep on Fridays: what is really done, ticked off together with you.',
+    'One todo list in Reminders that bots can tick off, and one ledger of your decisions.',
+    'Markdown files open in botlings’ own window and edit right in the text.',
+    'Permissions in one checklist that ticks live, no restart.',
+    'Tap the dictation key to bring botlings forward. It never jumps in front by itself.',
+    'Cleaner answers, connections you can switch off one by one, and many fixes.',
+  ]],
   ['0.3.3', '20 November 2026', [
     'Meety prepares the meetings you accepted, about two hours before, and writes a daily brief. Both only read, and you turn them on in Settings.',
     'Bots can ask each other. The one asking walks over, and you see the exchange in both chats.',
