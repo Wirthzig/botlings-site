@@ -88,6 +88,9 @@ const FEATURES: [string, string[]][] = [
 ];
 
 const CHANGES: [string, string, string[]][] = [
+  ['0.4.4', '10 December 2026', [
+    'Files a bot names outside its folder open again, in another repo or a synced SharePoint folder too.',
+  ]],
   ['0.4.3', '10 December 2026', [
     'botlings runs on Claude Code, on Codex, or on both. With Codex alone, Meety, meeting summaries and reviews run on it too.',
     'Setting up comes first: every permission, now with Full Disk Access, then Claude Code or Codex with download and sign-in.',
