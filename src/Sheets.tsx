@@ -20,11 +20,11 @@ const TITLE: Record<SheetId, string> = {
 const FAQ: [string, string][] = [
   ['Does it cost anything?', 'No, botlings is free.'],
   ['Which Macs does it run on?', 'Macs with an Apple chip (M1 or newer) and macOS 14 or later.'],
-  ['What do I need besides botlings?', 'Claude Code, installed and signed in with your Claude subscription, or an Anthropic API key. Meety helps you set it up on first launch.'],
-  ['Does it use my Claude subscription?', 'botlings runs your own installed Claude Code, so your bots use your plan or your API key, the same as Claude Code in a terminal. botlings never sees your login.'],
+  ['What do I need besides botlings?', 'Claude Code (signed in with your Claude subscription or an Anthropic API key), Codex (it comes with the ChatGPT app, signed in with your ChatGPT plan), or both. Meety helps you set it up on first launch.'],
+  ['Does it use my Claude subscription?', 'botlings runs your own installed Claude Code and Codex, so your bots use your plans or your API key, the same as in a terminal. botlings never sees your login.'],
   ['What stays on my Mac?', 'Dictation and meeting transcripts are made on your Mac with local speech models (about 600 MB, downloaded once). A meeting summary goes to Claude only when you ask for one.'],
   ['Can a bot change things without asking?', 'That’s up to you. In the default mode a bot asks before it edits files or runs commands, and Rex can check its work before it comes back to you.'],
-  ['Is botlings made by Anthropic?', 'No. botlings is an independent app that runs Claude Code. It is not affiliated with Anthropic.'],
+  ['Is botlings made by Anthropic?', 'No. botlings is an independent app that runs Claude Code and Codex. It is not affiliated with Anthropic or OpenAI.'],
 ];
 
 /** Everything the released app does, by topic. */
@@ -88,6 +88,11 @@ const FEATURES: [string, string[]][] = [
 ];
 
 const CHANGES: [string, string, string[]][] = [
+  ['0.4.3', '10 December 2026', [
+    'botlings runs on Claude Code, on Codex, or on both. With Codex alone, Meety, meeting summaries and reviews run on it too.',
+    'Setting up comes first: every permission, now with Full Disk Access, then Claude Code or Codex with download and sign-in.',
+    'Settings → Set up again brings those two steps back. A missing permission can be allowed right where it shows.',
+  ]],
   ['0.4.2', '10 December 2026', [
     'Meety has a chat: ask about your meetings, mails and what’s open. Open things wait as cards right above the field.',
     'Meety’s inbox looks a week back at most and knows an answer in the same DM counts. Older questions come once in the weekly sweep.',
@@ -218,7 +223,7 @@ const BODY: Record<SheetId, React.ReactNode> = {
   privacy: (
     <div className="prose">
       <p>This website sets no cookies and uses no analytics or tracking. It is hosted on GitHub Pages. GitHub processes the technical data needed to deliver it, such as your IP address, under its own privacy statement.</p>
-      <p>The botlings app has no account and no analytics of its own. Your bots talk to Anthropic through your own Claude Code, under your agreement with Anthropic. Dictation and meeting transcription happen on your Mac.</p>
+      <p>The botlings app has no account and no analytics of its own. Your bots talk to Anthropic through your own Claude Code, and to OpenAI through your own Codex, under your agreements with them. Dictation and meeting transcription happen on your Mac.</p>
       <p>Responsible for this website: Alexander Wirths, Deutschherrnufer 42, 60594 Frankfurt am Main, Germany. Email: <Email /></p>
     </div>
   ),
@@ -248,7 +253,7 @@ const BODY: Record<SheetId, React.ReactNode> = {
     <ol className="steps">
       <li><b>Open the download.</b> It’s botlings.dmg in your Downloads folder.</li>
       <li><b>Drag botlings into Applications.</b></li>
-      <li><b>Open botlings.</b> Meety wakes up and shows you the rest, including setting up Claude Code.</li>
+      <li><b>Open botlings.</b> Meety wakes up and shows you the rest, including the permissions and setting up Claude Code or Codex.</li>
       <li className="again">Download didn’t start? <a href={DOWNLOAD_URL}>Try again</a></li>
     </ol>
   ),
