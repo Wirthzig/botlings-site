@@ -371,7 +371,7 @@ export function App() {
         </header>
         <div className="hello">
           <button className="news" onClick={() => setSheet('new')}>New in 0.3.3. Meety prepares your meetings.</button>
-          <h1>Your Claude Code sessions, as little botlings<img className="h1-bot" src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" /></h1>
+          <h1>Your Claude Code and Codex sessions, as little botlings<img className="h1-bot" src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" /></h1>
         </div>
         <div className="guide" ref={measureGuide}>
           {guideW > 0 && (
