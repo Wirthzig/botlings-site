@@ -88,6 +88,13 @@ const FEATURES: [string, string[]][] = [
 ];
 
 const CHANGES: [string, string, string[]][] = [
+  ['0.4.2', '10 December 2026', [
+    'Meety has a chat: ask about your meetings, mails and what’s open. Open things wait as cards right above the field.',
+    'Meety’s inbox looks a week back at most and knows an answer in the same DM counts. Older questions come once in the weekly sweep.',
+    'The daily brief no longer brings what you already marked done.',
+    'Animals for your bots: cat, dog, fox, bear, bunny, mouse, duck, owl and penguin.',
+    'When a bot’s folder was moved or deleted, botlings says so plainly.',
+  ]],
   ['0.4.1', '9 December 2026', [
     'botlings tells you when an update is ready. Restart right away or let it install when you quit.',
     'After an update, a short card shows what is new.',
