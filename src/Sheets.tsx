@@ -67,7 +67,7 @@ const FEATURES: [string, string[]][] = [
     'Weekly sweep: on Fridays Meety goes through your todos and your bots’ week with you and ticks off what’s really done.',
     'One ledger of your decisions from meetings, Slack and mail, which your bots can look things up in.',
     'Automations: tell Meety what to look up and when, from yearly to hourly on the weekdays you pick, in a short wizard. It only reads and brings the result to its chat.',
-    'Meety’s own page: its model, its prompts, its look and its jobs.',
+    'Meety’s own page: a model for each job (Claude or OpenAI), its prompts, its look and its jobs.',
   ]],
   ['Dictation', [
     'Tap fn to bring botlings forward. Hold it a second to talk to a bot, or press it twice to talk hands-free.',
@@ -78,7 +78,7 @@ const FEATURES: [string, string[]][] = [
   ['Your setup', [
     'Your style: rules every Claude session reads, and suggestions from the corrections you make.',
     'Skills: every skill on your Mac, global or per project.',
-    'Connections: Slack, Notion, Jira and more, with who is logged in, and more to add. Switch one off for your bots, always allow one in a folder, and connect ChatGPT apps.',
+    'Connections: one library of Slack, Gmail, Notion and more, for Claude and ChatGPT alike, with who is logged in and more to add. For each service and provider: off, read only, or ask before each write.',
     'Permissions in one checklist that ticks the moment you allow something, without a restart. Skip it for now and allow them later in Settings.',
     'Claude Code and Codex install right from the setup, in Terminal.',
     'Hand open reminders to a bot.',
@@ -92,6 +92,13 @@ const FEATURES: [string, string[]][] = [
 ];
 
 const CHANGES: [string, string, string[]][] = [
+  ['0.5.2', '15 December 2026', [
+    'Connections is one library now: a row per service (Slack, Gmail, Notion…), whichever provider brings it, and on its page your access for each provider: Off, Read only or Ask.',
+    'Ask lets reading through without a card and asks before each write. Read only blocks the writing tools, also for a server you always allowed.',
+    'Bots on OpenAI models ask before writing through a connection too, the same way as on Claude.',
+    'Meety and automations run on OpenAI models as well, reading Slack and mail only through botlings’ read check. Meety’s page has a model for each job, and the wizard one for each automation.',
+    'Opened steps in a bot’s chat show the whole command.',
+  ]],
   ['0.5.1', '15 December 2026', [
     'New automations come with a wizard: what, when, which folder, then a last check. Times and days have their own fields, and editing walks through the same steps.',
     'Meety’s overview filters by meetings, briefs and automations, and the search looks through all of them.',
