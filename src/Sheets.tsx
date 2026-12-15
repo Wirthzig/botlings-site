@@ -52,6 +52,7 @@ const FEATURES: [string, string[]][] = [
   ['Rex', [
     'Rex, Meety’s older brother, checks a bot’s work before it comes back to you. He only reads and runs your checks, and you turn him on per bot.',
     'He checks code, the files a script made and drafted messages, each in their own way, and your writing rules with fixed checks first.',
+    'His own page: his model (Claude or OpenAI), the prompt he checks with, and his look.',
   ]],
   ['Meety and meetings', [
     'Record a meeting, you and the other side. It’s transcribed on your Mac while it runs.',
@@ -65,6 +66,8 @@ const FEATURES: [string, string[]][] = [
     'Inbox: once an hour Meety looks at new Slack messages, mails and meeting notes. What needs you comes one card at a time, with a suggestion: hand it to a bot, a meeting slot, a drafted answer or a reminder.',
     'Weekly sweep: on Fridays Meety goes through your todos and your bots’ week with you and ticks off what’s really done.',
     'One ledger of your decisions from meetings, Slack and mail, which your bots can look things up in.',
+    'Automations: tell Meety what to look up and when, from yearly to hourly on the weekdays you pick. It only reads and brings the result to its chat.',
+    'Meety’s own page: its model (Claude or OpenAI), its prompts, its look and its jobs.',
   ]],
   ['Dictation', [
     'Tap fn to bring botlings forward. Hold it a second to talk to a bot, or press it twice to talk hands-free.',
@@ -76,7 +79,8 @@ const FEATURES: [string, string[]][] = [
     'Your style: rules every Claude session reads, and suggestions from the corrections you make.',
     'Skills: every skill on your Mac, global or per project.',
     'Connections: Slack, Notion, Jira and more, with who is logged in, and more to add. Switch one off for your bots, always allow one in a folder, and connect ChatGPT apps.',
-    'Permissions in one checklist that ticks the moment you allow something, without a restart.',
+    'Permissions in one checklist that ticks the moment you allow something, without a restart. Skip it for now and macOS asks when a feature needs one.',
+    'Claude Code and Codex install from the setup with one click.',
     'Hand open reminders to a bot.',
   ]],
   ['Safety', [
@@ -88,6 +92,16 @@ const FEATURES: [string, string[]][] = [
 ];
 
 const CHANGES: [string, string, string[]][] = [
+  ['0.5.0', '15 December 2026', [
+    'Automations: tell Meety what to look up and when, from yearly to hourly on the weekdays you pick. Meety only reads and brings the result to its chat. Describe one in a sentence and Meety fills in the form, or ask any bot to set one up.',
+    'Meety and Rex have their own page, from their menu or Settings: their model (Claude or OpenAI), their prompts, their look and name. Meety’s jobs live there too.',
+    'Setup: skip the permissions for now, macOS asks once a feature needs one. Claude Code and Codex install with one click.',
+    'Connections open at once and check your servers in the background.',
+    'A bot’s questions stay in its chat, and steps in a row fold into one line. Under an answer, only that message’s results show.',
+    'Slack, Gmail and the rest show with their own name and logo, whatever their server is called.',
+    'Drag Meety aside while it looks through your inbox.',
+    'New installs start with the pill off and the input at the bottom.',
+  ]],
   ['0.4.4', '10 December 2026', [
     'Files a bot names outside its folder open again, in another repo or a synced SharePoint folder too.',
   ]],
