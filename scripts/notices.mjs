@@ -1,8 +1,9 @@
 // Writes public/notices.txt: the licences of what the page ships (React, Inter, the bot avatars).
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const file = dir => readFileSync(path.join(dir, readdirSync(dir).find(f => /^licen[cs]e/i.test(f))), 'utf8').trim();
 const bar = '='.repeat(72);
 const parts = [`The botlings website uses the software below. Their licences follow, as their authors ask.`];
