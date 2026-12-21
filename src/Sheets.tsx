@@ -224,6 +224,7 @@ function Notices() {
   return (
     <div className="notices">
       <p>{parts.intro}</p>
+      <p>The botlings app ships its own notices (Contents/Resources/THIRD-PARTY-NOTICES.txt in botlings.app). The same file as <a href={`${import.meta.env.BASE_URL}app-notices.txt`}>plain text</a>.</p>
       {parts.sections.map(s => (
         <section key={s.title}>
           <h3>{s.title}</h3>
